@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osg202-page-replacement-core"
+version = "1.2.0"
+description = "Trace-driven OPT FIFO LRU and Clock simulator for OSG202"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["osg_simulator*"]
+
+[tool.setuptools.package-data]
+osg_simulator = ["config/*.json"]

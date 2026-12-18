@@ -1,0 +1,34 @@
+[
+  {
+    "policy": "OPT",
+    "frames": 3,
+    "measured_faults": 3926,
+    "measured_hits": 5074,
+    "measured_fault_rate": 0.43622222222222223,
+    "measured_gap_to_opt": 0
+  },
+  {
+    "policy": "FIFO",
+    "frames": 3,
+    "measured_faults": 5817,
+    "measured_hits": 3183,
+    "measured_fault_rate": 0.6463333333333333,
+    "measured_gap_to_opt": 1891
+  },
+  {
+    "policy": "LRU",
+    "frames": 3,
+    "measured_faults": 5515,
+    "measured_hits": 3485,
+    "measured_fault_rate": 0.6127777777777778,
+    "measured_gap_to_opt": 1589
+  },
+  {
+    "policy": "CLOCK",
+    "frames": 3,
+    "measured_faults": 5774,
+    "measured_hits": 3226,
+    "measured_fault_rate": 0.6415555555555555,
+    "measured_gap_to_opt": 1848
+  }
+]

@@ -1,0 +1,5929 @@
+{
+  "schema_version": "1.0",
+  "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+  "trace_count": 42,
+  "reference_count": 410012,
+  "traces": [
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W1",
+      "seed": null,
+      "python_version": "3.12.14",
+      "parameters": {
+        "length": 12,
+        "stochastic": false,
+        "trace": [
+          1,
+          2,
+          3,
+          4,
+          1,
+          2,
+          5,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "validation_only": true,
+        "warmup": 0
+      },
+      "length": 12,
+      "warmup": 0,
+      "measured_references": 12,
+      "validation_only": true,
+      "trace_sha256": "91c3443b489616efba04f9e49ef05f3fecdb32f3d253e057190a8f57b72d8be3",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 12,
+          "kind": "belady_validation",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W1_deterministic.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W2",
+      "seed": 0,
+      "python_version": "3.12.14",
+      "parameters": {
+        "distribution": "uniform",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "02774123b871c6e86adaacaa64e3896fb2d0e84cd75cd18af3c19d64de1a68e0",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "uniform",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W2_seed_00.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W2",
+      "seed": 1,
+      "python_version": "3.12.14",
+      "parameters": {
+        "distribution": "uniform",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "5c604334c5824ef5646492c5ae328990507951677aed8907d2700201be570d24",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "uniform",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W2_seed_01.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W2",
+      "seed": 2,
+      "python_version": "3.12.14",
+      "parameters": {
+        "distribution": "uniform",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "18128494ed284a3a9666735f8b288a848b9264828dd60f5ec2b39f24b7147a8a",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "uniform",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W2_seed_02.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W2",
+      "seed": 3,
+      "python_version": "3.12.14",
+      "parameters": {
+        "distribution": "uniform",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "ac02856fc6f3faa203eb4003f1196be9a98b1aa1f585c8364ac63c4d510f0fb2",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "uniform",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W2_seed_03.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W2",
+      "seed": 4,
+      "python_version": "3.12.14",
+      "parameters": {
+        "distribution": "uniform",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "7bd1ceafd3ba455366e4fec22f4d5bf331bb566fcce4d103fec2ecfd22fa79f0",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "uniform",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W2_seed_04.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W2",
+      "seed": 5,
+      "python_version": "3.12.14",
+      "parameters": {
+        "distribution": "uniform",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "165c36cb41c4f2e2b65f9aa0aa5977c33936bb691cae4737f17e04c1950104e4",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "uniform",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W2_seed_05.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W2",
+      "seed": 6,
+      "python_version": "3.12.14",
+      "parameters": {
+        "distribution": "uniform",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "b2f871bf268010d083aa40da9465f587a6bc3c37fdccc872e3ab89f108028f2e",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "uniform",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W2_seed_06.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W2",
+      "seed": 7,
+      "python_version": "3.12.14",
+      "parameters": {
+        "distribution": "uniform",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "e0effa09977f8a75a9d2e3fc00391424f2684bca955d6b242f2d73d432f7deee",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "uniform",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W2_seed_07.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W2",
+      "seed": 8,
+      "python_version": "3.12.14",
+      "parameters": {
+        "distribution": "uniform",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "3b27ed1225760b70a445a8f347c14a19f79f3f2bcde127a2a16de5941ffd8460",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "uniform",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W2_seed_08.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W2",
+      "seed": 9,
+      "python_version": "3.12.14",
+      "parameters": {
+        "distribution": "uniform",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "862544152381991794fa287cc54db01cf8a0ba18b5a8cd82ad7a011a72d3d213",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "uniform",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W2_seed_09.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W3",
+      "seed": 0,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "distribution": "zipf",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "8ff5db8a4d263e479afe766340822eb56a5338bb453d084636df21b3e7a7342a",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "zipf",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W3_seed_00.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W3",
+      "seed": 1,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "distribution": "zipf",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "a42a1dad8d8870f65fc2e7ceaa893601389b87f5e79d2ea271d80f995d14f612",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "zipf",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W3_seed_01.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W3",
+      "seed": 2,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "distribution": "zipf",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "7c7bb01683a4af3398dac27efeb565c6edec66cae128976545dbf4b558098e63",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "zipf",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W3_seed_02.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W3",
+      "seed": 3,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "distribution": "zipf",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "bd187c9ca5d3469a3052ce1df3cf511cd812b605c9e384129be1ccc4a288dd8d",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "zipf",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W3_seed_03.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W3",
+      "seed": 4,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "distribution": "zipf",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "ac0071f1577e66cb04e826c145dff631afc7f9b7e35a278aa573f34beacd0c61",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "zipf",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W3_seed_04.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W3",
+      "seed": 5,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "distribution": "zipf",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "1dbae8d29f6d363ce936d2b6b92f700f33a77511118f48a6a3ef9b49fecc9066",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "zipf",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W3_seed_05.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W3",
+      "seed": 6,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "distribution": "zipf",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "8aa2b0e964d81d0e5baa15f4de2d0beb378f6fa1675b0305e27cb07c1aeed001",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "zipf",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W3_seed_06.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W3",
+      "seed": 7,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "distribution": "zipf",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "5dfaaa5c2cd6a3eff0651819b9d6ed3ff90c78432bd599ec423019af6620dc2c",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "zipf",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W3_seed_07.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W3",
+      "seed": 8,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "distribution": "zipf",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "694ec548a757c7a31b6ce7d5051ea6c8ec0d3081b333b119164dd67248e62f28",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "zipf",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W3_seed_08.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W3",
+      "seed": 9,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "distribution": "zipf",
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "pages": 32,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "11d0e8bd49c4be9ab30cc94a55d44be2ac58b6d7608ee589136f3a3ccf95d6b6",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "zipf",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W3_seed_09.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W4",
+      "seed": null,
+      "python_version": "3.12.14",
+      "parameters": {
+        "length": 10000,
+        "page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "pattern": "cycle",
+        "stochastic": false,
+        "warmup": 1000,
+        "working_set_pages": 8
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "18994556c0b07efbbf1f177c44ec93aa1a800eb0a26a4d4424e735b94b976640",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 10000,
+          "kind": "cycle",
+          "ordinal": 0
+        }
+      ],
+      "filename": "W4_deterministic.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W5",
+      "seed": 0,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_phase_sets": true,
+        "distribution": "phase_local_zipf",
+        "length": 10000,
+        "pages_per_phase": 8,
+        "phase_length": 2000,
+        "phase_page_ids": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        ],
+        "phases": 5,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "6ad4c2b16abf33a72a67aa4a66f062c3e60b2787b0dcf4d795c0fac23d7bbca8",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 2000,
+          "kind": "phase_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 2000,
+          "stop": 4000,
+          "kind": "phase_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 4000,
+          "stop": 6000,
+          "kind": "phase_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 6000,
+          "stop": 8000,
+          "kind": "phase_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 8000,
+          "stop": 10000,
+          "kind": "phase_zipf",
+          "ordinal": 4
+        }
+      ],
+      "filename": "W5_seed_00.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W5",
+      "seed": 1,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_phase_sets": true,
+        "distribution": "phase_local_zipf",
+        "length": 10000,
+        "pages_per_phase": 8,
+        "phase_length": 2000,
+        "phase_page_ids": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        ],
+        "phases": 5,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "48adff280d4dcaab419331f8561135d7f41a6591394a93551d60a0da31c1511f",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 2000,
+          "kind": "phase_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 2000,
+          "stop": 4000,
+          "kind": "phase_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 4000,
+          "stop": 6000,
+          "kind": "phase_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 6000,
+          "stop": 8000,
+          "kind": "phase_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 8000,
+          "stop": 10000,
+          "kind": "phase_zipf",
+          "ordinal": 4
+        }
+      ],
+      "filename": "W5_seed_01.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W5",
+      "seed": 2,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_phase_sets": true,
+        "distribution": "phase_local_zipf",
+        "length": 10000,
+        "pages_per_phase": 8,
+        "phase_length": 2000,
+        "phase_page_ids": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        ],
+        "phases": 5,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "94b9083cbc1ed512e1962de8500dcb8c55b37b9a1633ae583c182f201466565d",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 2000,
+          "kind": "phase_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 2000,
+          "stop": 4000,
+          "kind": "phase_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 4000,
+          "stop": 6000,
+          "kind": "phase_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 6000,
+          "stop": 8000,
+          "kind": "phase_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 8000,
+          "stop": 10000,
+          "kind": "phase_zipf",
+          "ordinal": 4
+        }
+      ],
+      "filename": "W5_seed_02.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W5",
+      "seed": 3,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_phase_sets": true,
+        "distribution": "phase_local_zipf",
+        "length": 10000,
+        "pages_per_phase": 8,
+        "phase_length": 2000,
+        "phase_page_ids": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        ],
+        "phases": 5,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "da5fe75b03703632ba49190ab4f9b997217d99e031d1d403c23f2b1a6d2b757a",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 2000,
+          "kind": "phase_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 2000,
+          "stop": 4000,
+          "kind": "phase_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 4000,
+          "stop": 6000,
+          "kind": "phase_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 6000,
+          "stop": 8000,
+          "kind": "phase_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 8000,
+          "stop": 10000,
+          "kind": "phase_zipf",
+          "ordinal": 4
+        }
+      ],
+      "filename": "W5_seed_03.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W5",
+      "seed": 4,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_phase_sets": true,
+        "distribution": "phase_local_zipf",
+        "length": 10000,
+        "pages_per_phase": 8,
+        "phase_length": 2000,
+        "phase_page_ids": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        ],
+        "phases": 5,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "396ae09e6fc31016e9d800108274e49bc7220f30483d748c9c28e3fd704b586c",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 2000,
+          "kind": "phase_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 2000,
+          "stop": 4000,
+          "kind": "phase_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 4000,
+          "stop": 6000,
+          "kind": "phase_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 6000,
+          "stop": 8000,
+          "kind": "phase_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 8000,
+          "stop": 10000,
+          "kind": "phase_zipf",
+          "ordinal": 4
+        }
+      ],
+      "filename": "W5_seed_04.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W5",
+      "seed": 5,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_phase_sets": true,
+        "distribution": "phase_local_zipf",
+        "length": 10000,
+        "pages_per_phase": 8,
+        "phase_length": 2000,
+        "phase_page_ids": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        ],
+        "phases": 5,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "9b1a34d76a4c3bd38c331aa2ddab40508733591ba7c2b9d62c0a6a506c422128",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 2000,
+          "kind": "phase_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 2000,
+          "stop": 4000,
+          "kind": "phase_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 4000,
+          "stop": 6000,
+          "kind": "phase_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 6000,
+          "stop": 8000,
+          "kind": "phase_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 8000,
+          "stop": 10000,
+          "kind": "phase_zipf",
+          "ordinal": 4
+        }
+      ],
+      "filename": "W5_seed_05.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W5",
+      "seed": 6,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_phase_sets": true,
+        "distribution": "phase_local_zipf",
+        "length": 10000,
+        "pages_per_phase": 8,
+        "phase_length": 2000,
+        "phase_page_ids": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        ],
+        "phases": 5,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "6242711c3878c3f2d73a6321611c141ada15cc37b15505c41174e707a8818dbd",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 2000,
+          "kind": "phase_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 2000,
+          "stop": 4000,
+          "kind": "phase_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 4000,
+          "stop": 6000,
+          "kind": "phase_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 6000,
+          "stop": 8000,
+          "kind": "phase_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 8000,
+          "stop": 10000,
+          "kind": "phase_zipf",
+          "ordinal": 4
+        }
+      ],
+      "filename": "W5_seed_06.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W5",
+      "seed": 7,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_phase_sets": true,
+        "distribution": "phase_local_zipf",
+        "length": 10000,
+        "pages_per_phase": 8,
+        "phase_length": 2000,
+        "phase_page_ids": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        ],
+        "phases": 5,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "12d26842ff61e5240b64fec51dede3f7340697cd548bef3a68da4bd2d0fd6dac",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 2000,
+          "kind": "phase_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 2000,
+          "stop": 4000,
+          "kind": "phase_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 4000,
+          "stop": 6000,
+          "kind": "phase_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 6000,
+          "stop": 8000,
+          "kind": "phase_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 8000,
+          "stop": 10000,
+          "kind": "phase_zipf",
+          "ordinal": 4
+        }
+      ],
+      "filename": "W5_seed_07.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W5",
+      "seed": 8,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_phase_sets": true,
+        "distribution": "phase_local_zipf",
+        "length": 10000,
+        "pages_per_phase": 8,
+        "phase_length": 2000,
+        "phase_page_ids": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        ],
+        "phases": 5,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "9e00418aeb02e9815ce0267ac7d0ec511813ccdc558f31837f8c2f5216d0a781",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 2000,
+          "kind": "phase_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 2000,
+          "stop": 4000,
+          "kind": "phase_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 4000,
+          "stop": 6000,
+          "kind": "phase_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 6000,
+          "stop": 8000,
+          "kind": "phase_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 8000,
+          "stop": 10000,
+          "kind": "phase_zipf",
+          "ordinal": 4
+        }
+      ],
+      "filename": "W5_seed_08.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W5",
+      "seed": 9,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_phase_sets": true,
+        "distribution": "phase_local_zipf",
+        "length": 10000,
+        "pages_per_phase": 8,
+        "phase_length": 2000,
+        "phase_page_ids": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          [
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        ],
+        "phases": 5,
+        "stochastic": true,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "94946573102f552732c36c7ca4e55b7d74c37494df082e32bcba90044cc33c04",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 2000,
+          "kind": "phase_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 2000,
+          "stop": 4000,
+          "kind": "phase_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 4000,
+          "stop": 6000,
+          "kind": "phase_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 6000,
+          "stop": 8000,
+          "kind": "phase_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 8000,
+          "stop": 10000,
+          "kind": "phase_zipf",
+          "ordinal": 4
+        }
+      ],
+      "filename": "W5_seed_09.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W6",
+      "seed": 0,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_hot_and_scan_sets": true,
+        "hot_page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hot_pages": 6,
+        "hot_references_per_scan": 400,
+        "length": 10000,
+        "pattern": "zipf_hot_set_then_scan",
+        "scan_page_ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "scan_pages": 16,
+        "stochastic": true,
+        "truncate_to_length": 10000,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "6c04702f46c60be57eb5244814b0ea83e0e541d990e7c73c6aa0ae0cf61839cb",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 400,
+          "kind": "hot_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 400,
+          "stop": 416,
+          "kind": "scan",
+          "ordinal": 0
+        },
+        {
+          "start": 416,
+          "stop": 816,
+          "kind": "hot_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 816,
+          "stop": 832,
+          "kind": "scan",
+          "ordinal": 1
+        },
+        {
+          "start": 832,
+          "stop": 1232,
+          "kind": "hot_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 1232,
+          "stop": 1248,
+          "kind": "scan",
+          "ordinal": 2
+        },
+        {
+          "start": 1248,
+          "stop": 1648,
+          "kind": "hot_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 1648,
+          "stop": 1664,
+          "kind": "scan",
+          "ordinal": 3
+        },
+        {
+          "start": 1664,
+          "stop": 2064,
+          "kind": "hot_zipf",
+          "ordinal": 4
+        },
+        {
+          "start": 2064,
+          "stop": 2080,
+          "kind": "scan",
+          "ordinal": 4
+        },
+        {
+          "start": 2080,
+          "stop": 2480,
+          "kind": "hot_zipf",
+          "ordinal": 5
+        },
+        {
+          "start": 2480,
+          "stop": 2496,
+          "kind": "scan",
+          "ordinal": 5
+        },
+        {
+          "start": 2496,
+          "stop": 2896,
+          "kind": "hot_zipf",
+          "ordinal": 6
+        },
+        {
+          "start": 2896,
+          "stop": 2912,
+          "kind": "scan",
+          "ordinal": 6
+        },
+        {
+          "start": 2912,
+          "stop": 3312,
+          "kind": "hot_zipf",
+          "ordinal": 7
+        },
+        {
+          "start": 3312,
+          "stop": 3328,
+          "kind": "scan",
+          "ordinal": 7
+        },
+        {
+          "start": 3328,
+          "stop": 3728,
+          "kind": "hot_zipf",
+          "ordinal": 8
+        },
+        {
+          "start": 3728,
+          "stop": 3744,
+          "kind": "scan",
+          "ordinal": 8
+        },
+        {
+          "start": 3744,
+          "stop": 4144,
+          "kind": "hot_zipf",
+          "ordinal": 9
+        },
+        {
+          "start": 4144,
+          "stop": 4160,
+          "kind": "scan",
+          "ordinal": 9
+        },
+        {
+          "start": 4160,
+          "stop": 4560,
+          "kind": "hot_zipf",
+          "ordinal": 10
+        },
+        {
+          "start": 4560,
+          "stop": 4576,
+          "kind": "scan",
+          "ordinal": 10
+        },
+        {
+          "start": 4576,
+          "stop": 4976,
+          "kind": "hot_zipf",
+          "ordinal": 11
+        },
+        {
+          "start": 4976,
+          "stop": 4992,
+          "kind": "scan",
+          "ordinal": 11
+        },
+        {
+          "start": 4992,
+          "stop": 5392,
+          "kind": "hot_zipf",
+          "ordinal": 12
+        },
+        {
+          "start": 5392,
+          "stop": 5408,
+          "kind": "scan",
+          "ordinal": 12
+        },
+        {
+          "start": 5408,
+          "stop": 5808,
+          "kind": "hot_zipf",
+          "ordinal": 13
+        },
+        {
+          "start": 5808,
+          "stop": 5824,
+          "kind": "scan",
+          "ordinal": 13
+        },
+        {
+          "start": 5824,
+          "stop": 6224,
+          "kind": "hot_zipf",
+          "ordinal": 14
+        },
+        {
+          "start": 6224,
+          "stop": 6240,
+          "kind": "scan",
+          "ordinal": 14
+        },
+        {
+          "start": 6240,
+          "stop": 6640,
+          "kind": "hot_zipf",
+          "ordinal": 15
+        },
+        {
+          "start": 6640,
+          "stop": 6656,
+          "kind": "scan",
+          "ordinal": 15
+        },
+        {
+          "start": 6656,
+          "stop": 7056,
+          "kind": "hot_zipf",
+          "ordinal": 16
+        },
+        {
+          "start": 7056,
+          "stop": 7072,
+          "kind": "scan",
+          "ordinal": 16
+        },
+        {
+          "start": 7072,
+          "stop": 7472,
+          "kind": "hot_zipf",
+          "ordinal": 17
+        },
+        {
+          "start": 7472,
+          "stop": 7488,
+          "kind": "scan",
+          "ordinal": 17
+        },
+        {
+          "start": 7488,
+          "stop": 7888,
+          "kind": "hot_zipf",
+          "ordinal": 18
+        },
+        {
+          "start": 7888,
+          "stop": 7904,
+          "kind": "scan",
+          "ordinal": 18
+        },
+        {
+          "start": 7904,
+          "stop": 8304,
+          "kind": "hot_zipf",
+          "ordinal": 19
+        },
+        {
+          "start": 8304,
+          "stop": 8320,
+          "kind": "scan",
+          "ordinal": 19
+        },
+        {
+          "start": 8320,
+          "stop": 8720,
+          "kind": "hot_zipf",
+          "ordinal": 20
+        },
+        {
+          "start": 8720,
+          "stop": 8736,
+          "kind": "scan",
+          "ordinal": 20
+        },
+        {
+          "start": 8736,
+          "stop": 9136,
+          "kind": "hot_zipf",
+          "ordinal": 21
+        },
+        {
+          "start": 9136,
+          "stop": 9152,
+          "kind": "scan",
+          "ordinal": 21
+        },
+        {
+          "start": 9152,
+          "stop": 9552,
+          "kind": "hot_zipf",
+          "ordinal": 22
+        },
+        {
+          "start": 9552,
+          "stop": 9568,
+          "kind": "scan",
+          "ordinal": 22
+        },
+        {
+          "start": 9568,
+          "stop": 9968,
+          "kind": "hot_zipf",
+          "ordinal": 23
+        },
+        {
+          "start": 9968,
+          "stop": 9984,
+          "kind": "scan",
+          "ordinal": 23
+        },
+        {
+          "start": 9984,
+          "stop": 10000,
+          "kind": "hot_zipf",
+          "ordinal": 24
+        }
+      ],
+      "filename": "W6_seed_00.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W6",
+      "seed": 1,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_hot_and_scan_sets": true,
+        "hot_page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hot_pages": 6,
+        "hot_references_per_scan": 400,
+        "length": 10000,
+        "pattern": "zipf_hot_set_then_scan",
+        "scan_page_ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "scan_pages": 16,
+        "stochastic": true,
+        "truncate_to_length": 10000,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "a858ade6a66dff73e179806f7aac2ad0bdf0f6873b6d876a68e5870f0e35f85d",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 400,
+          "kind": "hot_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 400,
+          "stop": 416,
+          "kind": "scan",
+          "ordinal": 0
+        },
+        {
+          "start": 416,
+          "stop": 816,
+          "kind": "hot_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 816,
+          "stop": 832,
+          "kind": "scan",
+          "ordinal": 1
+        },
+        {
+          "start": 832,
+          "stop": 1232,
+          "kind": "hot_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 1232,
+          "stop": 1248,
+          "kind": "scan",
+          "ordinal": 2
+        },
+        {
+          "start": 1248,
+          "stop": 1648,
+          "kind": "hot_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 1648,
+          "stop": 1664,
+          "kind": "scan",
+          "ordinal": 3
+        },
+        {
+          "start": 1664,
+          "stop": 2064,
+          "kind": "hot_zipf",
+          "ordinal": 4
+        },
+        {
+          "start": 2064,
+          "stop": 2080,
+          "kind": "scan",
+          "ordinal": 4
+        },
+        {
+          "start": 2080,
+          "stop": 2480,
+          "kind": "hot_zipf",
+          "ordinal": 5
+        },
+        {
+          "start": 2480,
+          "stop": 2496,
+          "kind": "scan",
+          "ordinal": 5
+        },
+        {
+          "start": 2496,
+          "stop": 2896,
+          "kind": "hot_zipf",
+          "ordinal": 6
+        },
+        {
+          "start": 2896,
+          "stop": 2912,
+          "kind": "scan",
+          "ordinal": 6
+        },
+        {
+          "start": 2912,
+          "stop": 3312,
+          "kind": "hot_zipf",
+          "ordinal": 7
+        },
+        {
+          "start": 3312,
+          "stop": 3328,
+          "kind": "scan",
+          "ordinal": 7
+        },
+        {
+          "start": 3328,
+          "stop": 3728,
+          "kind": "hot_zipf",
+          "ordinal": 8
+        },
+        {
+          "start": 3728,
+          "stop": 3744,
+          "kind": "scan",
+          "ordinal": 8
+        },
+        {
+          "start": 3744,
+          "stop": 4144,
+          "kind": "hot_zipf",
+          "ordinal": 9
+        },
+        {
+          "start": 4144,
+          "stop": 4160,
+          "kind": "scan",
+          "ordinal": 9
+        },
+        {
+          "start": 4160,
+          "stop": 4560,
+          "kind": "hot_zipf",
+          "ordinal": 10
+        },
+        {
+          "start": 4560,
+          "stop": 4576,
+          "kind": "scan",
+          "ordinal": 10
+        },
+        {
+          "start": 4576,
+          "stop": 4976,
+          "kind": "hot_zipf",
+          "ordinal": 11
+        },
+        {
+          "start": 4976,
+          "stop": 4992,
+          "kind": "scan",
+          "ordinal": 11
+        },
+        {
+          "start": 4992,
+          "stop": 5392,
+          "kind": "hot_zipf",
+          "ordinal": 12
+        },
+        {
+          "start": 5392,
+          "stop": 5408,
+          "kind": "scan",
+          "ordinal": 12
+        },
+        {
+          "start": 5408,
+          "stop": 5808,
+          "kind": "hot_zipf",
+          "ordinal": 13
+        },
+        {
+          "start": 5808,
+          "stop": 5824,
+          "kind": "scan",
+          "ordinal": 13
+        },
+        {
+          "start": 5824,
+          "stop": 6224,
+          "kind": "hot_zipf",
+          "ordinal": 14
+        },
+        {
+          "start": 6224,
+          "stop": 6240,
+          "kind": "scan",
+          "ordinal": 14
+        },
+        {
+          "start": 6240,
+          "stop": 6640,
+          "kind": "hot_zipf",
+          "ordinal": 15
+        },
+        {
+          "start": 6640,
+          "stop": 6656,
+          "kind": "scan",
+          "ordinal": 15
+        },
+        {
+          "start": 6656,
+          "stop": 7056,
+          "kind": "hot_zipf",
+          "ordinal": 16
+        },
+        {
+          "start": 7056,
+          "stop": 7072,
+          "kind": "scan",
+          "ordinal": 16
+        },
+        {
+          "start": 7072,
+          "stop": 7472,
+          "kind": "hot_zipf",
+          "ordinal": 17
+        },
+        {
+          "start": 7472,
+          "stop": 7488,
+          "kind": "scan",
+          "ordinal": 17
+        },
+        {
+          "start": 7488,
+          "stop": 7888,
+          "kind": "hot_zipf",
+          "ordinal": 18
+        },
+        {
+          "start": 7888,
+          "stop": 7904,
+          "kind": "scan",
+          "ordinal": 18
+        },
+        {
+          "start": 7904,
+          "stop": 8304,
+          "kind": "hot_zipf",
+          "ordinal": 19
+        },
+        {
+          "start": 8304,
+          "stop": 8320,
+          "kind": "scan",
+          "ordinal": 19
+        },
+        {
+          "start": 8320,
+          "stop": 8720,
+          "kind": "hot_zipf",
+          "ordinal": 20
+        },
+        {
+          "start": 8720,
+          "stop": 8736,
+          "kind": "scan",
+          "ordinal": 20
+        },
+        {
+          "start": 8736,
+          "stop": 9136,
+          "kind": "hot_zipf",
+          "ordinal": 21
+        },
+        {
+          "start": 9136,
+          "stop": 9152,
+          "kind": "scan",
+          "ordinal": 21
+        },
+        {
+          "start": 9152,
+          "stop": 9552,
+          "kind": "hot_zipf",
+          "ordinal": 22
+        },
+        {
+          "start": 9552,
+          "stop": 9568,
+          "kind": "scan",
+          "ordinal": 22
+        },
+        {
+          "start": 9568,
+          "stop": 9968,
+          "kind": "hot_zipf",
+          "ordinal": 23
+        },
+        {
+          "start": 9968,
+          "stop": 9984,
+          "kind": "scan",
+          "ordinal": 23
+        },
+        {
+          "start": 9984,
+          "stop": 10000,
+          "kind": "hot_zipf",
+          "ordinal": 24
+        }
+      ],
+      "filename": "W6_seed_01.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W6",
+      "seed": 2,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_hot_and_scan_sets": true,
+        "hot_page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hot_pages": 6,
+        "hot_references_per_scan": 400,
+        "length": 10000,
+        "pattern": "zipf_hot_set_then_scan",
+        "scan_page_ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "scan_pages": 16,
+        "stochastic": true,
+        "truncate_to_length": 10000,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "d38abb72f3c47f51b65a996a7c53198b1a97b0205f4b17653f89acba6d269248",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 400,
+          "kind": "hot_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 400,
+          "stop": 416,
+          "kind": "scan",
+          "ordinal": 0
+        },
+        {
+          "start": 416,
+          "stop": 816,
+          "kind": "hot_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 816,
+          "stop": 832,
+          "kind": "scan",
+          "ordinal": 1
+        },
+        {
+          "start": 832,
+          "stop": 1232,
+          "kind": "hot_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 1232,
+          "stop": 1248,
+          "kind": "scan",
+          "ordinal": 2
+        },
+        {
+          "start": 1248,
+          "stop": 1648,
+          "kind": "hot_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 1648,
+          "stop": 1664,
+          "kind": "scan",
+          "ordinal": 3
+        },
+        {
+          "start": 1664,
+          "stop": 2064,
+          "kind": "hot_zipf",
+          "ordinal": 4
+        },
+        {
+          "start": 2064,
+          "stop": 2080,
+          "kind": "scan",
+          "ordinal": 4
+        },
+        {
+          "start": 2080,
+          "stop": 2480,
+          "kind": "hot_zipf",
+          "ordinal": 5
+        },
+        {
+          "start": 2480,
+          "stop": 2496,
+          "kind": "scan",
+          "ordinal": 5
+        },
+        {
+          "start": 2496,
+          "stop": 2896,
+          "kind": "hot_zipf",
+          "ordinal": 6
+        },
+        {
+          "start": 2896,
+          "stop": 2912,
+          "kind": "scan",
+          "ordinal": 6
+        },
+        {
+          "start": 2912,
+          "stop": 3312,
+          "kind": "hot_zipf",
+          "ordinal": 7
+        },
+        {
+          "start": 3312,
+          "stop": 3328,
+          "kind": "scan",
+          "ordinal": 7
+        },
+        {
+          "start": 3328,
+          "stop": 3728,
+          "kind": "hot_zipf",
+          "ordinal": 8
+        },
+        {
+          "start": 3728,
+          "stop": 3744,
+          "kind": "scan",
+          "ordinal": 8
+        },
+        {
+          "start": 3744,
+          "stop": 4144,
+          "kind": "hot_zipf",
+          "ordinal": 9
+        },
+        {
+          "start": 4144,
+          "stop": 4160,
+          "kind": "scan",
+          "ordinal": 9
+        },
+        {
+          "start": 4160,
+          "stop": 4560,
+          "kind": "hot_zipf",
+          "ordinal": 10
+        },
+        {
+          "start": 4560,
+          "stop": 4576,
+          "kind": "scan",
+          "ordinal": 10
+        },
+        {
+          "start": 4576,
+          "stop": 4976,
+          "kind": "hot_zipf",
+          "ordinal": 11
+        },
+        {
+          "start": 4976,
+          "stop": 4992,
+          "kind": "scan",
+          "ordinal": 11
+        },
+        {
+          "start": 4992,
+          "stop": 5392,
+          "kind": "hot_zipf",
+          "ordinal": 12
+        },
+        {
+          "start": 5392,
+          "stop": 5408,
+          "kind": "scan",
+          "ordinal": 12
+        },
+        {
+          "start": 5408,
+          "stop": 5808,
+          "kind": "hot_zipf",
+          "ordinal": 13
+        },
+        {
+          "start": 5808,
+          "stop": 5824,
+          "kind": "scan",
+          "ordinal": 13
+        },
+        {
+          "start": 5824,
+          "stop": 6224,
+          "kind": "hot_zipf",
+          "ordinal": 14
+        },
+        {
+          "start": 6224,
+          "stop": 6240,
+          "kind": "scan",
+          "ordinal": 14
+        },
+        {
+          "start": 6240,
+          "stop": 6640,
+          "kind": "hot_zipf",
+          "ordinal": 15
+        },
+        {
+          "start": 6640,
+          "stop": 6656,
+          "kind": "scan",
+          "ordinal": 15
+        },
+        {
+          "start": 6656,
+          "stop": 7056,
+          "kind": "hot_zipf",
+          "ordinal": 16
+        },
+        {
+          "start": 7056,
+          "stop": 7072,
+          "kind": "scan",
+          "ordinal": 16
+        },
+        {
+          "start": 7072,
+          "stop": 7472,
+          "kind": "hot_zipf",
+          "ordinal": 17
+        },
+        {
+          "start": 7472,
+          "stop": 7488,
+          "kind": "scan",
+          "ordinal": 17
+        },
+        {
+          "start": 7488,
+          "stop": 7888,
+          "kind": "hot_zipf",
+          "ordinal": 18
+        },
+        {
+          "start": 7888,
+          "stop": 7904,
+          "kind": "scan",
+          "ordinal": 18
+        },
+        {
+          "start": 7904,
+          "stop": 8304,
+          "kind": "hot_zipf",
+          "ordinal": 19
+        },
+        {
+          "start": 8304,
+          "stop": 8320,
+          "kind": "scan",
+          "ordinal": 19
+        },
+        {
+          "start": 8320,
+          "stop": 8720,
+          "kind": "hot_zipf",
+          "ordinal": 20
+        },
+        {
+          "start": 8720,
+          "stop": 8736,
+          "kind": "scan",
+          "ordinal": 20
+        },
+        {
+          "start": 8736,
+          "stop": 9136,
+          "kind": "hot_zipf",
+          "ordinal": 21
+        },
+        {
+          "start": 9136,
+          "stop": 9152,
+          "kind": "scan",
+          "ordinal": 21
+        },
+        {
+          "start": 9152,
+          "stop": 9552,
+          "kind": "hot_zipf",
+          "ordinal": 22
+        },
+        {
+          "start": 9552,
+          "stop": 9568,
+          "kind": "scan",
+          "ordinal": 22
+        },
+        {
+          "start": 9568,
+          "stop": 9968,
+          "kind": "hot_zipf",
+          "ordinal": 23
+        },
+        {
+          "start": 9968,
+          "stop": 9984,
+          "kind": "scan",
+          "ordinal": 23
+        },
+        {
+          "start": 9984,
+          "stop": 10000,
+          "kind": "hot_zipf",
+          "ordinal": 24
+        }
+      ],
+      "filename": "W6_seed_02.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W6",
+      "seed": 3,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_hot_and_scan_sets": true,
+        "hot_page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hot_pages": 6,
+        "hot_references_per_scan": 400,
+        "length": 10000,
+        "pattern": "zipf_hot_set_then_scan",
+        "scan_page_ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "scan_pages": 16,
+        "stochastic": true,
+        "truncate_to_length": 10000,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "cca3f6f1ed4d25fa8c807c5f2a44f6ddacd6a2af09787c1083f5345071cb1cb2",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 400,
+          "kind": "hot_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 400,
+          "stop": 416,
+          "kind": "scan",
+          "ordinal": 0
+        },
+        {
+          "start": 416,
+          "stop": 816,
+          "kind": "hot_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 816,
+          "stop": 832,
+          "kind": "scan",
+          "ordinal": 1
+        },
+        {
+          "start": 832,
+          "stop": 1232,
+          "kind": "hot_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 1232,
+          "stop": 1248,
+          "kind": "scan",
+          "ordinal": 2
+        },
+        {
+          "start": 1248,
+          "stop": 1648,
+          "kind": "hot_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 1648,
+          "stop": 1664,
+          "kind": "scan",
+          "ordinal": 3
+        },
+        {
+          "start": 1664,
+          "stop": 2064,
+          "kind": "hot_zipf",
+          "ordinal": 4
+        },
+        {
+          "start": 2064,
+          "stop": 2080,
+          "kind": "scan",
+          "ordinal": 4
+        },
+        {
+          "start": 2080,
+          "stop": 2480,
+          "kind": "hot_zipf",
+          "ordinal": 5
+        },
+        {
+          "start": 2480,
+          "stop": 2496,
+          "kind": "scan",
+          "ordinal": 5
+        },
+        {
+          "start": 2496,
+          "stop": 2896,
+          "kind": "hot_zipf",
+          "ordinal": 6
+        },
+        {
+          "start": 2896,
+          "stop": 2912,
+          "kind": "scan",
+          "ordinal": 6
+        },
+        {
+          "start": 2912,
+          "stop": 3312,
+          "kind": "hot_zipf",
+          "ordinal": 7
+        },
+        {
+          "start": 3312,
+          "stop": 3328,
+          "kind": "scan",
+          "ordinal": 7
+        },
+        {
+          "start": 3328,
+          "stop": 3728,
+          "kind": "hot_zipf",
+          "ordinal": 8
+        },
+        {
+          "start": 3728,
+          "stop": 3744,
+          "kind": "scan",
+          "ordinal": 8
+        },
+        {
+          "start": 3744,
+          "stop": 4144,
+          "kind": "hot_zipf",
+          "ordinal": 9
+        },
+        {
+          "start": 4144,
+          "stop": 4160,
+          "kind": "scan",
+          "ordinal": 9
+        },
+        {
+          "start": 4160,
+          "stop": 4560,
+          "kind": "hot_zipf",
+          "ordinal": 10
+        },
+        {
+          "start": 4560,
+          "stop": 4576,
+          "kind": "scan",
+          "ordinal": 10
+        },
+        {
+          "start": 4576,
+          "stop": 4976,
+          "kind": "hot_zipf",
+          "ordinal": 11
+        },
+        {
+          "start": 4976,
+          "stop": 4992,
+          "kind": "scan",
+          "ordinal": 11
+        },
+        {
+          "start": 4992,
+          "stop": 5392,
+          "kind": "hot_zipf",
+          "ordinal": 12
+        },
+        {
+          "start": 5392,
+          "stop": 5408,
+          "kind": "scan",
+          "ordinal": 12
+        },
+        {
+          "start": 5408,
+          "stop": 5808,
+          "kind": "hot_zipf",
+          "ordinal": 13
+        },
+        {
+          "start": 5808,
+          "stop": 5824,
+          "kind": "scan",
+          "ordinal": 13
+        },
+        {
+          "start": 5824,
+          "stop": 6224,
+          "kind": "hot_zipf",
+          "ordinal": 14
+        },
+        {
+          "start": 6224,
+          "stop": 6240,
+          "kind": "scan",
+          "ordinal": 14
+        },
+        {
+          "start": 6240,
+          "stop": 6640,
+          "kind": "hot_zipf",
+          "ordinal": 15
+        },
+        {
+          "start": 6640,
+          "stop": 6656,
+          "kind": "scan",
+          "ordinal": 15
+        },
+        {
+          "start": 6656,
+          "stop": 7056,
+          "kind": "hot_zipf",
+          "ordinal": 16
+        },
+        {
+          "start": 7056,
+          "stop": 7072,
+          "kind": "scan",
+          "ordinal": 16
+        },
+        {
+          "start": 7072,
+          "stop": 7472,
+          "kind": "hot_zipf",
+          "ordinal": 17
+        },
+        {
+          "start": 7472,
+          "stop": 7488,
+          "kind": "scan",
+          "ordinal": 17
+        },
+        {
+          "start": 7488,
+          "stop": 7888,
+          "kind": "hot_zipf",
+          "ordinal": 18
+        },
+        {
+          "start": 7888,
+          "stop": 7904,
+          "kind": "scan",
+          "ordinal": 18
+        },
+        {
+          "start": 7904,
+          "stop": 8304,
+          "kind": "hot_zipf",
+          "ordinal": 19
+        },
+        {
+          "start": 8304,
+          "stop": 8320,
+          "kind": "scan",
+          "ordinal": 19
+        },
+        {
+          "start": 8320,
+          "stop": 8720,
+          "kind": "hot_zipf",
+          "ordinal": 20
+        },
+        {
+          "start": 8720,
+          "stop": 8736,
+          "kind": "scan",
+          "ordinal": 20
+        },
+        {
+          "start": 8736,
+          "stop": 9136,
+          "kind": "hot_zipf",
+          "ordinal": 21
+        },
+        {
+          "start": 9136,
+          "stop": 9152,
+          "kind": "scan",
+          "ordinal": 21
+        },
+        {
+          "start": 9152,
+          "stop": 9552,
+          "kind": "hot_zipf",
+          "ordinal": 22
+        },
+        {
+          "start": 9552,
+          "stop": 9568,
+          "kind": "scan",
+          "ordinal": 22
+        },
+        {
+          "start": 9568,
+          "stop": 9968,
+          "kind": "hot_zipf",
+          "ordinal": 23
+        },
+        {
+          "start": 9968,
+          "stop": 9984,
+          "kind": "scan",
+          "ordinal": 23
+        },
+        {
+          "start": 9984,
+          "stop": 10000,
+          "kind": "hot_zipf",
+          "ordinal": 24
+        }
+      ],
+      "filename": "W6_seed_03.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W6",
+      "seed": 4,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_hot_and_scan_sets": true,
+        "hot_page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hot_pages": 6,
+        "hot_references_per_scan": 400,
+        "length": 10000,
+        "pattern": "zipf_hot_set_then_scan",
+        "scan_page_ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "scan_pages": 16,
+        "stochastic": true,
+        "truncate_to_length": 10000,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "69cadc9267affa04e46785aea3e2037fd66c8ca3bdb17b44d723a27f5e94a513",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 400,
+          "kind": "hot_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 400,
+          "stop": 416,
+          "kind": "scan",
+          "ordinal": 0
+        },
+        {
+          "start": 416,
+          "stop": 816,
+          "kind": "hot_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 816,
+          "stop": 832,
+          "kind": "scan",
+          "ordinal": 1
+        },
+        {
+          "start": 832,
+          "stop": 1232,
+          "kind": "hot_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 1232,
+          "stop": 1248,
+          "kind": "scan",
+          "ordinal": 2
+        },
+        {
+          "start": 1248,
+          "stop": 1648,
+          "kind": "hot_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 1648,
+          "stop": 1664,
+          "kind": "scan",
+          "ordinal": 3
+        },
+        {
+          "start": 1664,
+          "stop": 2064,
+          "kind": "hot_zipf",
+          "ordinal": 4
+        },
+        {
+          "start": 2064,
+          "stop": 2080,
+          "kind": "scan",
+          "ordinal": 4
+        },
+        {
+          "start": 2080,
+          "stop": 2480,
+          "kind": "hot_zipf",
+          "ordinal": 5
+        },
+        {
+          "start": 2480,
+          "stop": 2496,
+          "kind": "scan",
+          "ordinal": 5
+        },
+        {
+          "start": 2496,
+          "stop": 2896,
+          "kind": "hot_zipf",
+          "ordinal": 6
+        },
+        {
+          "start": 2896,
+          "stop": 2912,
+          "kind": "scan",
+          "ordinal": 6
+        },
+        {
+          "start": 2912,
+          "stop": 3312,
+          "kind": "hot_zipf",
+          "ordinal": 7
+        },
+        {
+          "start": 3312,
+          "stop": 3328,
+          "kind": "scan",
+          "ordinal": 7
+        },
+        {
+          "start": 3328,
+          "stop": 3728,
+          "kind": "hot_zipf",
+          "ordinal": 8
+        },
+        {
+          "start": 3728,
+          "stop": 3744,
+          "kind": "scan",
+          "ordinal": 8
+        },
+        {
+          "start": 3744,
+          "stop": 4144,
+          "kind": "hot_zipf",
+          "ordinal": 9
+        },
+        {
+          "start": 4144,
+          "stop": 4160,
+          "kind": "scan",
+          "ordinal": 9
+        },
+        {
+          "start": 4160,
+          "stop": 4560,
+          "kind": "hot_zipf",
+          "ordinal": 10
+        },
+        {
+          "start": 4560,
+          "stop": 4576,
+          "kind": "scan",
+          "ordinal": 10
+        },
+        {
+          "start": 4576,
+          "stop": 4976,
+          "kind": "hot_zipf",
+          "ordinal": 11
+        },
+        {
+          "start": 4976,
+          "stop": 4992,
+          "kind": "scan",
+          "ordinal": 11
+        },
+        {
+          "start": 4992,
+          "stop": 5392,
+          "kind": "hot_zipf",
+          "ordinal": 12
+        },
+        {
+          "start": 5392,
+          "stop": 5408,
+          "kind": "scan",
+          "ordinal": 12
+        },
+        {
+          "start": 5408,
+          "stop": 5808,
+          "kind": "hot_zipf",
+          "ordinal": 13
+        },
+        {
+          "start": 5808,
+          "stop": 5824,
+          "kind": "scan",
+          "ordinal": 13
+        },
+        {
+          "start": 5824,
+          "stop": 6224,
+          "kind": "hot_zipf",
+          "ordinal": 14
+        },
+        {
+          "start": 6224,
+          "stop": 6240,
+          "kind": "scan",
+          "ordinal": 14
+        },
+        {
+          "start": 6240,
+          "stop": 6640,
+          "kind": "hot_zipf",
+          "ordinal": 15
+        },
+        {
+          "start": 6640,
+          "stop": 6656,
+          "kind": "scan",
+          "ordinal": 15
+        },
+        {
+          "start": 6656,
+          "stop": 7056,
+          "kind": "hot_zipf",
+          "ordinal": 16
+        },
+        {
+          "start": 7056,
+          "stop": 7072,
+          "kind": "scan",
+          "ordinal": 16
+        },
+        {
+          "start": 7072,
+          "stop": 7472,
+          "kind": "hot_zipf",
+          "ordinal": 17
+        },
+        {
+          "start": 7472,
+          "stop": 7488,
+          "kind": "scan",
+          "ordinal": 17
+        },
+        {
+          "start": 7488,
+          "stop": 7888,
+          "kind": "hot_zipf",
+          "ordinal": 18
+        },
+        {
+          "start": 7888,
+          "stop": 7904,
+          "kind": "scan",
+          "ordinal": 18
+        },
+        {
+          "start": 7904,
+          "stop": 8304,
+          "kind": "hot_zipf",
+          "ordinal": 19
+        },
+        {
+          "start": 8304,
+          "stop": 8320,
+          "kind": "scan",
+          "ordinal": 19
+        },
+        {
+          "start": 8320,
+          "stop": 8720,
+          "kind": "hot_zipf",
+          "ordinal": 20
+        },
+        {
+          "start": 8720,
+          "stop": 8736,
+          "kind": "scan",
+          "ordinal": 20
+        },
+        {
+          "start": 8736,
+          "stop": 9136,
+          "kind": "hot_zipf",
+          "ordinal": 21
+        },
+        {
+          "start": 9136,
+          "stop": 9152,
+          "kind": "scan",
+          "ordinal": 21
+        },
+        {
+          "start": 9152,
+          "stop": 9552,
+          "kind": "hot_zipf",
+          "ordinal": 22
+        },
+        {
+          "start": 9552,
+          "stop": 9568,
+          "kind": "scan",
+          "ordinal": 22
+        },
+        {
+          "start": 9568,
+          "stop": 9968,
+          "kind": "hot_zipf",
+          "ordinal": 23
+        },
+        {
+          "start": 9968,
+          "stop": 9984,
+          "kind": "scan",
+          "ordinal": 23
+        },
+        {
+          "start": 9984,
+          "stop": 10000,
+          "kind": "hot_zipf",
+          "ordinal": 24
+        }
+      ],
+      "filename": "W6_seed_04.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W6",
+      "seed": 5,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_hot_and_scan_sets": true,
+        "hot_page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hot_pages": 6,
+        "hot_references_per_scan": 400,
+        "length": 10000,
+        "pattern": "zipf_hot_set_then_scan",
+        "scan_page_ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "scan_pages": 16,
+        "stochastic": true,
+        "truncate_to_length": 10000,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "8eae8f124fe9252563c77e82b345f72b754e4563e2f9deac8168749d1cbbaa34",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 400,
+          "kind": "hot_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 400,
+          "stop": 416,
+          "kind": "scan",
+          "ordinal": 0
+        },
+        {
+          "start": 416,
+          "stop": 816,
+          "kind": "hot_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 816,
+          "stop": 832,
+          "kind": "scan",
+          "ordinal": 1
+        },
+        {
+          "start": 832,
+          "stop": 1232,
+          "kind": "hot_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 1232,
+          "stop": 1248,
+          "kind": "scan",
+          "ordinal": 2
+        },
+        {
+          "start": 1248,
+          "stop": 1648,
+          "kind": "hot_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 1648,
+          "stop": 1664,
+          "kind": "scan",
+          "ordinal": 3
+        },
+        {
+          "start": 1664,
+          "stop": 2064,
+          "kind": "hot_zipf",
+          "ordinal": 4
+        },
+        {
+          "start": 2064,
+          "stop": 2080,
+          "kind": "scan",
+          "ordinal": 4
+        },
+        {
+          "start": 2080,
+          "stop": 2480,
+          "kind": "hot_zipf",
+          "ordinal": 5
+        },
+        {
+          "start": 2480,
+          "stop": 2496,
+          "kind": "scan",
+          "ordinal": 5
+        },
+        {
+          "start": 2496,
+          "stop": 2896,
+          "kind": "hot_zipf",
+          "ordinal": 6
+        },
+        {
+          "start": 2896,
+          "stop": 2912,
+          "kind": "scan",
+          "ordinal": 6
+        },
+        {
+          "start": 2912,
+          "stop": 3312,
+          "kind": "hot_zipf",
+          "ordinal": 7
+        },
+        {
+          "start": 3312,
+          "stop": 3328,
+          "kind": "scan",
+          "ordinal": 7
+        },
+        {
+          "start": 3328,
+          "stop": 3728,
+          "kind": "hot_zipf",
+          "ordinal": 8
+        },
+        {
+          "start": 3728,
+          "stop": 3744,
+          "kind": "scan",
+          "ordinal": 8
+        },
+        {
+          "start": 3744,
+          "stop": 4144,
+          "kind": "hot_zipf",
+          "ordinal": 9
+        },
+        {
+          "start": 4144,
+          "stop": 4160,
+          "kind": "scan",
+          "ordinal": 9
+        },
+        {
+          "start": 4160,
+          "stop": 4560,
+          "kind": "hot_zipf",
+          "ordinal": 10
+        },
+        {
+          "start": 4560,
+          "stop": 4576,
+          "kind": "scan",
+          "ordinal": 10
+        },
+        {
+          "start": 4576,
+          "stop": 4976,
+          "kind": "hot_zipf",
+          "ordinal": 11
+        },
+        {
+          "start": 4976,
+          "stop": 4992,
+          "kind": "scan",
+          "ordinal": 11
+        },
+        {
+          "start": 4992,
+          "stop": 5392,
+          "kind": "hot_zipf",
+          "ordinal": 12
+        },
+        {
+          "start": 5392,
+          "stop": 5408,
+          "kind": "scan",
+          "ordinal": 12
+        },
+        {
+          "start": 5408,
+          "stop": 5808,
+          "kind": "hot_zipf",
+          "ordinal": 13
+        },
+        {
+          "start": 5808,
+          "stop": 5824,
+          "kind": "scan",
+          "ordinal": 13
+        },
+        {
+          "start": 5824,
+          "stop": 6224,
+          "kind": "hot_zipf",
+          "ordinal": 14
+        },
+        {
+          "start": 6224,
+          "stop": 6240,
+          "kind": "scan",
+          "ordinal": 14
+        },
+        {
+          "start": 6240,
+          "stop": 6640,
+          "kind": "hot_zipf",
+          "ordinal": 15
+        },
+        {
+          "start": 6640,
+          "stop": 6656,
+          "kind": "scan",
+          "ordinal": 15
+        },
+        {
+          "start": 6656,
+          "stop": 7056,
+          "kind": "hot_zipf",
+          "ordinal": 16
+        },
+        {
+          "start": 7056,
+          "stop": 7072,
+          "kind": "scan",
+          "ordinal": 16
+        },
+        {
+          "start": 7072,
+          "stop": 7472,
+          "kind": "hot_zipf",
+          "ordinal": 17
+        },
+        {
+          "start": 7472,
+          "stop": 7488,
+          "kind": "scan",
+          "ordinal": 17
+        },
+        {
+          "start": 7488,
+          "stop": 7888,
+          "kind": "hot_zipf",
+          "ordinal": 18
+        },
+        {
+          "start": 7888,
+          "stop": 7904,
+          "kind": "scan",
+          "ordinal": 18
+        },
+        {
+          "start": 7904,
+          "stop": 8304,
+          "kind": "hot_zipf",
+          "ordinal": 19
+        },
+        {
+          "start": 8304,
+          "stop": 8320,
+          "kind": "scan",
+          "ordinal": 19
+        },
+        {
+          "start": 8320,
+          "stop": 8720,
+          "kind": "hot_zipf",
+          "ordinal": 20
+        },
+        {
+          "start": 8720,
+          "stop": 8736,
+          "kind": "scan",
+          "ordinal": 20
+        },
+        {
+          "start": 8736,
+          "stop": 9136,
+          "kind": "hot_zipf",
+          "ordinal": 21
+        },
+        {
+          "start": 9136,
+          "stop": 9152,
+          "kind": "scan",
+          "ordinal": 21
+        },
+        {
+          "start": 9152,
+          "stop": 9552,
+          "kind": "hot_zipf",
+          "ordinal": 22
+        },
+        {
+          "start": 9552,
+          "stop": 9568,
+          "kind": "scan",
+          "ordinal": 22
+        },
+        {
+          "start": 9568,
+          "stop": 9968,
+          "kind": "hot_zipf",
+          "ordinal": 23
+        },
+        {
+          "start": 9968,
+          "stop": 9984,
+          "kind": "scan",
+          "ordinal": 23
+        },
+        {
+          "start": 9984,
+          "stop": 10000,
+          "kind": "hot_zipf",
+          "ordinal": 24
+        }
+      ],
+      "filename": "W6_seed_05.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W6",
+      "seed": 6,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_hot_and_scan_sets": true,
+        "hot_page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hot_pages": 6,
+        "hot_references_per_scan": 400,
+        "length": 10000,
+        "pattern": "zipf_hot_set_then_scan",
+        "scan_page_ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "scan_pages": 16,
+        "stochastic": true,
+        "truncate_to_length": 10000,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "19965cad0412f364aec1e7d7c363f8660705dd8e0e220e740aa5433a7e227ccb",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 400,
+          "kind": "hot_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 400,
+          "stop": 416,
+          "kind": "scan",
+          "ordinal": 0
+        },
+        {
+          "start": 416,
+          "stop": 816,
+          "kind": "hot_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 816,
+          "stop": 832,
+          "kind": "scan",
+          "ordinal": 1
+        },
+        {
+          "start": 832,
+          "stop": 1232,
+          "kind": "hot_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 1232,
+          "stop": 1248,
+          "kind": "scan",
+          "ordinal": 2
+        },
+        {
+          "start": 1248,
+          "stop": 1648,
+          "kind": "hot_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 1648,
+          "stop": 1664,
+          "kind": "scan",
+          "ordinal": 3
+        },
+        {
+          "start": 1664,
+          "stop": 2064,
+          "kind": "hot_zipf",
+          "ordinal": 4
+        },
+        {
+          "start": 2064,
+          "stop": 2080,
+          "kind": "scan",
+          "ordinal": 4
+        },
+        {
+          "start": 2080,
+          "stop": 2480,
+          "kind": "hot_zipf",
+          "ordinal": 5
+        },
+        {
+          "start": 2480,
+          "stop": 2496,
+          "kind": "scan",
+          "ordinal": 5
+        },
+        {
+          "start": 2496,
+          "stop": 2896,
+          "kind": "hot_zipf",
+          "ordinal": 6
+        },
+        {
+          "start": 2896,
+          "stop": 2912,
+          "kind": "scan",
+          "ordinal": 6
+        },
+        {
+          "start": 2912,
+          "stop": 3312,
+          "kind": "hot_zipf",
+          "ordinal": 7
+        },
+        {
+          "start": 3312,
+          "stop": 3328,
+          "kind": "scan",
+          "ordinal": 7
+        },
+        {
+          "start": 3328,
+          "stop": 3728,
+          "kind": "hot_zipf",
+          "ordinal": 8
+        },
+        {
+          "start": 3728,
+          "stop": 3744,
+          "kind": "scan",
+          "ordinal": 8
+        },
+        {
+          "start": 3744,
+          "stop": 4144,
+          "kind": "hot_zipf",
+          "ordinal": 9
+        },
+        {
+          "start": 4144,
+          "stop": 4160,
+          "kind": "scan",
+          "ordinal": 9
+        },
+        {
+          "start": 4160,
+          "stop": 4560,
+          "kind": "hot_zipf",
+          "ordinal": 10
+        },
+        {
+          "start": 4560,
+          "stop": 4576,
+          "kind": "scan",
+          "ordinal": 10
+        },
+        {
+          "start": 4576,
+          "stop": 4976,
+          "kind": "hot_zipf",
+          "ordinal": 11
+        },
+        {
+          "start": 4976,
+          "stop": 4992,
+          "kind": "scan",
+          "ordinal": 11
+        },
+        {
+          "start": 4992,
+          "stop": 5392,
+          "kind": "hot_zipf",
+          "ordinal": 12
+        },
+        {
+          "start": 5392,
+          "stop": 5408,
+          "kind": "scan",
+          "ordinal": 12
+        },
+        {
+          "start": 5408,
+          "stop": 5808,
+          "kind": "hot_zipf",
+          "ordinal": 13
+        },
+        {
+          "start": 5808,
+          "stop": 5824,
+          "kind": "scan",
+          "ordinal": 13
+        },
+        {
+          "start": 5824,
+          "stop": 6224,
+          "kind": "hot_zipf",
+          "ordinal": 14
+        },
+        {
+          "start": 6224,
+          "stop": 6240,
+          "kind": "scan",
+          "ordinal": 14
+        },
+        {
+          "start": 6240,
+          "stop": 6640,
+          "kind": "hot_zipf",
+          "ordinal": 15
+        },
+        {
+          "start": 6640,
+          "stop": 6656,
+          "kind": "scan",
+          "ordinal": 15
+        },
+        {
+          "start": 6656,
+          "stop": 7056,
+          "kind": "hot_zipf",
+          "ordinal": 16
+        },
+        {
+          "start": 7056,
+          "stop": 7072,
+          "kind": "scan",
+          "ordinal": 16
+        },
+        {
+          "start": 7072,
+          "stop": 7472,
+          "kind": "hot_zipf",
+          "ordinal": 17
+        },
+        {
+          "start": 7472,
+          "stop": 7488,
+          "kind": "scan",
+          "ordinal": 17
+        },
+        {
+          "start": 7488,
+          "stop": 7888,
+          "kind": "hot_zipf",
+          "ordinal": 18
+        },
+        {
+          "start": 7888,
+          "stop": 7904,
+          "kind": "scan",
+          "ordinal": 18
+        },
+        {
+          "start": 7904,
+          "stop": 8304,
+          "kind": "hot_zipf",
+          "ordinal": 19
+        },
+        {
+          "start": 8304,
+          "stop": 8320,
+          "kind": "scan",
+          "ordinal": 19
+        },
+        {
+          "start": 8320,
+          "stop": 8720,
+          "kind": "hot_zipf",
+          "ordinal": 20
+        },
+        {
+          "start": 8720,
+          "stop": 8736,
+          "kind": "scan",
+          "ordinal": 20
+        },
+        {
+          "start": 8736,
+          "stop": 9136,
+          "kind": "hot_zipf",
+          "ordinal": 21
+        },
+        {
+          "start": 9136,
+          "stop": 9152,
+          "kind": "scan",
+          "ordinal": 21
+        },
+        {
+          "start": 9152,
+          "stop": 9552,
+          "kind": "hot_zipf",
+          "ordinal": 22
+        },
+        {
+          "start": 9552,
+          "stop": 9568,
+          "kind": "scan",
+          "ordinal": 22
+        },
+        {
+          "start": 9568,
+          "stop": 9968,
+          "kind": "hot_zipf",
+          "ordinal": 23
+        },
+        {
+          "start": 9968,
+          "stop": 9984,
+          "kind": "scan",
+          "ordinal": 23
+        },
+        {
+          "start": 9984,
+          "stop": 10000,
+          "kind": "hot_zipf",
+          "ordinal": 24
+        }
+      ],
+      "filename": "W6_seed_06.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W6",
+      "seed": 7,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_hot_and_scan_sets": true,
+        "hot_page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hot_pages": 6,
+        "hot_references_per_scan": 400,
+        "length": 10000,
+        "pattern": "zipf_hot_set_then_scan",
+        "scan_page_ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "scan_pages": 16,
+        "stochastic": true,
+        "truncate_to_length": 10000,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "9827822e22d5ea8a5bd09cc212dcc99eb46295dc550a337f89e30b506febd8e4",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 400,
+          "kind": "hot_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 400,
+          "stop": 416,
+          "kind": "scan",
+          "ordinal": 0
+        },
+        {
+          "start": 416,
+          "stop": 816,
+          "kind": "hot_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 816,
+          "stop": 832,
+          "kind": "scan",
+          "ordinal": 1
+        },
+        {
+          "start": 832,
+          "stop": 1232,
+          "kind": "hot_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 1232,
+          "stop": 1248,
+          "kind": "scan",
+          "ordinal": 2
+        },
+        {
+          "start": 1248,
+          "stop": 1648,
+          "kind": "hot_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 1648,
+          "stop": 1664,
+          "kind": "scan",
+          "ordinal": 3
+        },
+        {
+          "start": 1664,
+          "stop": 2064,
+          "kind": "hot_zipf",
+          "ordinal": 4
+        },
+        {
+          "start": 2064,
+          "stop": 2080,
+          "kind": "scan",
+          "ordinal": 4
+        },
+        {
+          "start": 2080,
+          "stop": 2480,
+          "kind": "hot_zipf",
+          "ordinal": 5
+        },
+        {
+          "start": 2480,
+          "stop": 2496,
+          "kind": "scan",
+          "ordinal": 5
+        },
+        {
+          "start": 2496,
+          "stop": 2896,
+          "kind": "hot_zipf",
+          "ordinal": 6
+        },
+        {
+          "start": 2896,
+          "stop": 2912,
+          "kind": "scan",
+          "ordinal": 6
+        },
+        {
+          "start": 2912,
+          "stop": 3312,
+          "kind": "hot_zipf",
+          "ordinal": 7
+        },
+        {
+          "start": 3312,
+          "stop": 3328,
+          "kind": "scan",
+          "ordinal": 7
+        },
+        {
+          "start": 3328,
+          "stop": 3728,
+          "kind": "hot_zipf",
+          "ordinal": 8
+        },
+        {
+          "start": 3728,
+          "stop": 3744,
+          "kind": "scan",
+          "ordinal": 8
+        },
+        {
+          "start": 3744,
+          "stop": 4144,
+          "kind": "hot_zipf",
+          "ordinal": 9
+        },
+        {
+          "start": 4144,
+          "stop": 4160,
+          "kind": "scan",
+          "ordinal": 9
+        },
+        {
+          "start": 4160,
+          "stop": 4560,
+          "kind": "hot_zipf",
+          "ordinal": 10
+        },
+        {
+          "start": 4560,
+          "stop": 4576,
+          "kind": "scan",
+          "ordinal": 10
+        },
+        {
+          "start": 4576,
+          "stop": 4976,
+          "kind": "hot_zipf",
+          "ordinal": 11
+        },
+        {
+          "start": 4976,
+          "stop": 4992,
+          "kind": "scan",
+          "ordinal": 11
+        },
+        {
+          "start": 4992,
+          "stop": 5392,
+          "kind": "hot_zipf",
+          "ordinal": 12
+        },
+        {
+          "start": 5392,
+          "stop": 5408,
+          "kind": "scan",
+          "ordinal": 12
+        },
+        {
+          "start": 5408,
+          "stop": 5808,
+          "kind": "hot_zipf",
+          "ordinal": 13
+        },
+        {
+          "start": 5808,
+          "stop": 5824,
+          "kind": "scan",
+          "ordinal": 13
+        },
+        {
+          "start": 5824,
+          "stop": 6224,
+          "kind": "hot_zipf",
+          "ordinal": 14
+        },
+        {
+          "start": 6224,
+          "stop": 6240,
+          "kind": "scan",
+          "ordinal": 14
+        },
+        {
+          "start": 6240,
+          "stop": 6640,
+          "kind": "hot_zipf",
+          "ordinal": 15
+        },
+        {
+          "start": 6640,
+          "stop": 6656,
+          "kind": "scan",
+          "ordinal": 15
+        },
+        {
+          "start": 6656,
+          "stop": 7056,
+          "kind": "hot_zipf",
+          "ordinal": 16
+        },
+        {
+          "start": 7056,
+          "stop": 7072,
+          "kind": "scan",
+          "ordinal": 16
+        },
+        {
+          "start": 7072,
+          "stop": 7472,
+          "kind": "hot_zipf",
+          "ordinal": 17
+        },
+        {
+          "start": 7472,
+          "stop": 7488,
+          "kind": "scan",
+          "ordinal": 17
+        },
+        {
+          "start": 7488,
+          "stop": 7888,
+          "kind": "hot_zipf",
+          "ordinal": 18
+        },
+        {
+          "start": 7888,
+          "stop": 7904,
+          "kind": "scan",
+          "ordinal": 18
+        },
+        {
+          "start": 7904,
+          "stop": 8304,
+          "kind": "hot_zipf",
+          "ordinal": 19
+        },
+        {
+          "start": 8304,
+          "stop": 8320,
+          "kind": "scan",
+          "ordinal": 19
+        },
+        {
+          "start": 8320,
+          "stop": 8720,
+          "kind": "hot_zipf",
+          "ordinal": 20
+        },
+        {
+          "start": 8720,
+          "stop": 8736,
+          "kind": "scan",
+          "ordinal": 20
+        },
+        {
+          "start": 8736,
+          "stop": 9136,
+          "kind": "hot_zipf",
+          "ordinal": 21
+        },
+        {
+          "start": 9136,
+          "stop": 9152,
+          "kind": "scan",
+          "ordinal": 21
+        },
+        {
+          "start": 9152,
+          "stop": 9552,
+          "kind": "hot_zipf",
+          "ordinal": 22
+        },
+        {
+          "start": 9552,
+          "stop": 9568,
+          "kind": "scan",
+          "ordinal": 22
+        },
+        {
+          "start": 9568,
+          "stop": 9968,
+          "kind": "hot_zipf",
+          "ordinal": 23
+        },
+        {
+          "start": 9968,
+          "stop": 9984,
+          "kind": "scan",
+          "ordinal": 23
+        },
+        {
+          "start": 9984,
+          "stop": 10000,
+          "kind": "hot_zipf",
+          "ordinal": 24
+        }
+      ],
+      "filename": "W6_seed_07.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W6",
+      "seed": 8,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_hot_and_scan_sets": true,
+        "hot_page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hot_pages": 6,
+        "hot_references_per_scan": 400,
+        "length": 10000,
+        "pattern": "zipf_hot_set_then_scan",
+        "scan_page_ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "scan_pages": 16,
+        "stochastic": true,
+        "truncate_to_length": 10000,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "ad69139da95e3078de909a48ca4ac57dc24db881b54ec61e5f97ff8e2f3b150a",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 400,
+          "kind": "hot_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 400,
+          "stop": 416,
+          "kind": "scan",
+          "ordinal": 0
+        },
+        {
+          "start": 416,
+          "stop": 816,
+          "kind": "hot_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 816,
+          "stop": 832,
+          "kind": "scan",
+          "ordinal": 1
+        },
+        {
+          "start": 832,
+          "stop": 1232,
+          "kind": "hot_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 1232,
+          "stop": 1248,
+          "kind": "scan",
+          "ordinal": 2
+        },
+        {
+          "start": 1248,
+          "stop": 1648,
+          "kind": "hot_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 1648,
+          "stop": 1664,
+          "kind": "scan",
+          "ordinal": 3
+        },
+        {
+          "start": 1664,
+          "stop": 2064,
+          "kind": "hot_zipf",
+          "ordinal": 4
+        },
+        {
+          "start": 2064,
+          "stop": 2080,
+          "kind": "scan",
+          "ordinal": 4
+        },
+        {
+          "start": 2080,
+          "stop": 2480,
+          "kind": "hot_zipf",
+          "ordinal": 5
+        },
+        {
+          "start": 2480,
+          "stop": 2496,
+          "kind": "scan",
+          "ordinal": 5
+        },
+        {
+          "start": 2496,
+          "stop": 2896,
+          "kind": "hot_zipf",
+          "ordinal": 6
+        },
+        {
+          "start": 2896,
+          "stop": 2912,
+          "kind": "scan",
+          "ordinal": 6
+        },
+        {
+          "start": 2912,
+          "stop": 3312,
+          "kind": "hot_zipf",
+          "ordinal": 7
+        },
+        {
+          "start": 3312,
+          "stop": 3328,
+          "kind": "scan",
+          "ordinal": 7
+        },
+        {
+          "start": 3328,
+          "stop": 3728,
+          "kind": "hot_zipf",
+          "ordinal": 8
+        },
+        {
+          "start": 3728,
+          "stop": 3744,
+          "kind": "scan",
+          "ordinal": 8
+        },
+        {
+          "start": 3744,
+          "stop": 4144,
+          "kind": "hot_zipf",
+          "ordinal": 9
+        },
+        {
+          "start": 4144,
+          "stop": 4160,
+          "kind": "scan",
+          "ordinal": 9
+        },
+        {
+          "start": 4160,
+          "stop": 4560,
+          "kind": "hot_zipf",
+          "ordinal": 10
+        },
+        {
+          "start": 4560,
+          "stop": 4576,
+          "kind": "scan",
+          "ordinal": 10
+        },
+        {
+          "start": 4576,
+          "stop": 4976,
+          "kind": "hot_zipf",
+          "ordinal": 11
+        },
+        {
+          "start": 4976,
+          "stop": 4992,
+          "kind": "scan",
+          "ordinal": 11
+        },
+        {
+          "start": 4992,
+          "stop": 5392,
+          "kind": "hot_zipf",
+          "ordinal": 12
+        },
+        {
+          "start": 5392,
+          "stop": 5408,
+          "kind": "scan",
+          "ordinal": 12
+        },
+        {
+          "start": 5408,
+          "stop": 5808,
+          "kind": "hot_zipf",
+          "ordinal": 13
+        },
+        {
+          "start": 5808,
+          "stop": 5824,
+          "kind": "scan",
+          "ordinal": 13
+        },
+        {
+          "start": 5824,
+          "stop": 6224,
+          "kind": "hot_zipf",
+          "ordinal": 14
+        },
+        {
+          "start": 6224,
+          "stop": 6240,
+          "kind": "scan",
+          "ordinal": 14
+        },
+        {
+          "start": 6240,
+          "stop": 6640,
+          "kind": "hot_zipf",
+          "ordinal": 15
+        },
+        {
+          "start": 6640,
+          "stop": 6656,
+          "kind": "scan",
+          "ordinal": 15
+        },
+        {
+          "start": 6656,
+          "stop": 7056,
+          "kind": "hot_zipf",
+          "ordinal": 16
+        },
+        {
+          "start": 7056,
+          "stop": 7072,
+          "kind": "scan",
+          "ordinal": 16
+        },
+        {
+          "start": 7072,
+          "stop": 7472,
+          "kind": "hot_zipf",
+          "ordinal": 17
+        },
+        {
+          "start": 7472,
+          "stop": 7488,
+          "kind": "scan",
+          "ordinal": 17
+        },
+        {
+          "start": 7488,
+          "stop": 7888,
+          "kind": "hot_zipf",
+          "ordinal": 18
+        },
+        {
+          "start": 7888,
+          "stop": 7904,
+          "kind": "scan",
+          "ordinal": 18
+        },
+        {
+          "start": 7904,
+          "stop": 8304,
+          "kind": "hot_zipf",
+          "ordinal": 19
+        },
+        {
+          "start": 8304,
+          "stop": 8320,
+          "kind": "scan",
+          "ordinal": 19
+        },
+        {
+          "start": 8320,
+          "stop": 8720,
+          "kind": "hot_zipf",
+          "ordinal": 20
+        },
+        {
+          "start": 8720,
+          "stop": 8736,
+          "kind": "scan",
+          "ordinal": 20
+        },
+        {
+          "start": 8736,
+          "stop": 9136,
+          "kind": "hot_zipf",
+          "ordinal": 21
+        },
+        {
+          "start": 9136,
+          "stop": 9152,
+          "kind": "scan",
+          "ordinal": 21
+        },
+        {
+          "start": 9152,
+          "stop": 9552,
+          "kind": "hot_zipf",
+          "ordinal": 22
+        },
+        {
+          "start": 9552,
+          "stop": 9568,
+          "kind": "scan",
+          "ordinal": 22
+        },
+        {
+          "start": 9568,
+          "stop": 9968,
+          "kind": "hot_zipf",
+          "ordinal": 23
+        },
+        {
+          "start": 9968,
+          "stop": 9984,
+          "kind": "scan",
+          "ordinal": 23
+        },
+        {
+          "start": 9984,
+          "stop": 10000,
+          "kind": "hot_zipf",
+          "ordinal": 24
+        }
+      ],
+      "filename": "W6_seed_08.json"
+    },
+    {
+      "schema_version": "1.0",
+      "generator_version": "1.0",
+      "specification_sha256": "c4fbe277c1ee55d470aaff4957a9727a6a0d597bb2e489d10681debd36bd9eea",
+      "workload_id": "W6",
+      "seed": 9,
+      "python_version": "3.12.14",
+      "parameters": {
+        "alpha": 1.25,
+        "disjoint_hot_and_scan_sets": true,
+        "hot_page_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "hot_pages": 6,
+        "hot_references_per_scan": 400,
+        "length": 10000,
+        "pattern": "zipf_hot_set_then_scan",
+        "scan_page_ids": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "scan_pages": 16,
+        "stochastic": true,
+        "truncate_to_length": 10000,
+        "warmup": 1000
+      },
+      "length": 10000,
+      "warmup": 1000,
+      "measured_references": 9000,
+      "validation_only": false,
+      "trace_sha256": "d3ee8d452768d95f4b9ce5bf60cf25c814688b2056ca481de466fb9bb0d40c5b",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 400,
+          "kind": "hot_zipf",
+          "ordinal": 0
+        },
+        {
+          "start": 400,
+          "stop": 416,
+          "kind": "scan",
+          "ordinal": 0
+        },
+        {
+          "start": 416,
+          "stop": 816,
+          "kind": "hot_zipf",
+          "ordinal": 1
+        },
+        {
+          "start": 816,
+          "stop": 832,
+          "kind": "scan",
+          "ordinal": 1
+        },
+        {
+          "start": 832,
+          "stop": 1232,
+          "kind": "hot_zipf",
+          "ordinal": 2
+        },
+        {
+          "start": 1232,
+          "stop": 1248,
+          "kind": "scan",
+          "ordinal": 2
+        },
+        {
+          "start": 1248,
+          "stop": 1648,
+          "kind": "hot_zipf",
+          "ordinal": 3
+        },
+        {
+          "start": 1648,
+          "stop": 1664,
+          "kind": "scan",
+          "ordinal": 3
+        },
+        {
+          "start": 1664,
+          "stop": 2064,
+          "kind": "hot_zipf",
+          "ordinal": 4
+        },
+        {
+          "start": 2064,
+          "stop": 2080,
+          "kind": "scan",
+          "ordinal": 4
+        },
+        {
+          "start": 2080,
+          "stop": 2480,
+          "kind": "hot_zipf",
+          "ordinal": 5
+        },
+        {
+          "start": 2480,
+          "stop": 2496,
+          "kind": "scan",
+          "ordinal": 5
+        },
+        {
+          "start": 2496,
+          "stop": 2896,
+          "kind": "hot_zipf",
+          "ordinal": 6
+        },
+        {
+          "start": 2896,
+          "stop": 2912,
+          "kind": "scan",
+          "ordinal": 6
+        },
+        {
+          "start": 2912,
+          "stop": 3312,
+          "kind": "hot_zipf",
+          "ordinal": 7
+        },
+        {
+          "start": 3312,
+          "stop": 3328,
+          "kind": "scan",
+          "ordinal": 7
+        },
+        {
+          "start": 3328,
+          "stop": 3728,
+          "kind": "hot_zipf",
+          "ordinal": 8
+        },
+        {
+          "start": 3728,
+          "stop": 3744,
+          "kind": "scan",
+          "ordinal": 8
+        },
+        {
+          "start": 3744,
+          "stop": 4144,
+          "kind": "hot_zipf",
+          "ordinal": 9
+        },
+        {
+          "start": 4144,
+          "stop": 4160,
+          "kind": "scan",
+          "ordinal": 9
+        },
+        {
+          "start": 4160,
+          "stop": 4560,
+          "kind": "hot_zipf",
+          "ordinal": 10
+        },
+        {
+          "start": 4560,
+          "stop": 4576,
+          "kind": "scan",
+          "ordinal": 10
+        },
+        {
+          "start": 4576,
+          "stop": 4976,
+          "kind": "hot_zipf",
+          "ordinal": 11
+        },
+        {
+          "start": 4976,
+          "stop": 4992,
+          "kind": "scan",
+          "ordinal": 11
+        },
+        {
+          "start": 4992,
+          "stop": 5392,
+          "kind": "hot_zipf",
+          "ordinal": 12
+        },
+        {
+          "start": 5392,
+          "stop": 5408,
+          "kind": "scan",
+          "ordinal": 12
+        },
+        {
+          "start": 5408,
+          "stop": 5808,
+          "kind": "hot_zipf",
+          "ordinal": 13
+        },
+        {
+          "start": 5808,
+          "stop": 5824,
+          "kind": "scan",
+          "ordinal": 13
+        },
+        {
+          "start": 5824,
+          "stop": 6224,
+          "kind": "hot_zipf",
+          "ordinal": 14
+        },
+        {
+          "start": 6224,
+          "stop": 6240,
+          "kind": "scan",
+          "ordinal": 14
+        },
+        {
+          "start": 6240,
+          "stop": 6640,
+          "kind": "hot_zipf",
+          "ordinal": 15
+        },
+        {
+          "start": 6640,
+          "stop": 6656,
+          "kind": "scan",
+          "ordinal": 15
+        },
+        {
+          "start": 6656,
+          "stop": 7056,
+          "kind": "hot_zipf",
+          "ordinal": 16
+        },
+        {
+          "start": 7056,
+          "stop": 7072,
+          "kind": "scan",
+          "ordinal": 16
+        },
+        {
+          "start": 7072,
+          "stop": 7472,
+          "kind": "hot_zipf",
+          "ordinal": 17
+        },
+        {
+          "start": 7472,
+          "stop": 7488,
+          "kind": "scan",
+          "ordinal": 17
+        },
+        {
+          "start": 7488,
+          "stop": 7888,
+          "kind": "hot_zipf",
+          "ordinal": 18
+        },
+        {
+          "start": 7888,
+          "stop": 7904,
+          "kind": "scan",
+          "ordinal": 18
+        },
+        {
+          "start": 7904,
+          "stop": 8304,
+          "kind": "hot_zipf",
+          "ordinal": 19
+        },
+        {
+          "start": 8304,
+          "stop": 8320,
+          "kind": "scan",
+          "ordinal": 19
+        },
+        {
+          "start": 8320,
+          "stop": 8720,
+          "kind": "hot_zipf",
+          "ordinal": 20
+        },
+        {
+          "start": 8720,
+          "stop": 8736,
+          "kind": "scan",
+          "ordinal": 20
+        },
+        {
+          "start": 8736,
+          "stop": 9136,
+          "kind": "hot_zipf",
+          "ordinal": 21
+        },
+        {
+          "start": 9136,
+          "stop": 9152,
+          "kind": "scan",
+          "ordinal": 21
+        },
+        {
+          "start": 9152,
+          "stop": 9552,
+          "kind": "hot_zipf",
+          "ordinal": 22
+        },
+        {
+          "start": 9552,
+          "stop": 9568,
+          "kind": "scan",
+          "ordinal": 22
+        },
+        {
+          "start": 9568,
+          "stop": 9968,
+          "kind": "hot_zipf",
+          "ordinal": 23
+        },
+        {
+          "start": 9968,
+          "stop": 9984,
+          "kind": "scan",
+          "ordinal": 23
+        },
+        {
+          "start": 9984,
+          "stop": 10000,
+          "kind": "hot_zipf",
+          "ordinal": 24
+        }
+      ],
+      "filename": "W6_seed_09.json"
+    }
+  ]
+}

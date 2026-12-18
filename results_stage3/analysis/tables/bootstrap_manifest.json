@@ -1,0 +1,13 @@
+{
+  "input_sha256": "17d2a00abab53b92d9e326f835757a2b4ccb549b002774ab40e08f3838242ec4",
+  "bootstrap_seed": 2026,
+  "resamples": 10000,
+  "confidence_level": 0.95,
+  "bootstrap_unit": "seed",
+  "method": "percentile",
+  "resampling": "shared seed indices across policies and metrics",
+  "na_handling": "mean of valid values; omit undefined resample means",
+  "deterministic_workload": "W4: no confidence intervals",
+  "numpy_version": "2.5.3",
+  "pandas_version": "3.0.6"
+}

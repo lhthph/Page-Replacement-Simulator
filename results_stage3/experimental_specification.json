@@ -1,0 +1,34 @@
+{
+  "protocol_version": "1.0",
+  "status": "workload_generators_instrumentation_metrics_implemented",
+  "source_report": "OSG_RBL_Report_ClassSE2111_Group4(2).docx",
+  "source_sections": ["3.1", "3.2"],
+  "python_target": "3.11",
+  "policies": ["OPT", "FIFO", "LRU", "CLOCK"],
+  "frame_counts": [2, 3, 4, 6, 8, 12, 16],
+  "seed_ids": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "seed_choice_note": "The report specifies ten recorded seeds, but not their values; this implementation fixes IDs 0 through 9 for the next stage.",
+  "trace_length": 10000,
+  "warmup_references": 1000,
+  "measured_references": 9000,
+  "generator": {
+    "version": "1.0",
+    "rng": "python.random.Random local instance",
+    "uniform_sampler": "randrange(32)",
+    "zipf_sampler": "finite categorical inverse CDF; weights rank^(-alpha); bisect_right; random()",
+    "page_mapping": "rank 1 maps to the smallest page ID; zero-based except canonical W1",
+    "W5_rng": "one continuous RNG per trace, no reseeding at phase boundaries",
+    "W6_scan_order": "ascending IDs 6 through 21 repeated each scan"
+  },
+  "workloads": {
+    "W1": {"validation_only": true, "trace": [1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5], "length": 12, "warmup": 0, "stochastic": false},
+    "W2": {"distribution": "uniform", "pages": 32, "stochastic": true},
+    "W3": {"distribution": "zipf", "pages": 32, "alpha": 1.25, "stochastic": true},
+    "W4": {"pattern": "cycle", "working_set_pages": 8, "stochastic": false},
+    "W5": {"distribution": "phase_local_zipf", "alpha": 1.25, "phases": 5, "phase_length": 2000, "pages_per_phase": 8, "disjoint_phase_sets": true, "stochastic": true},
+    "W6": {"pattern": "zipf_hot_set_then_scan", "alpha": 1.25, "hot_pages": 6, "scan_pages": 16, "hot_references_per_scan": 400, "disjoint_hot_and_scan_sets": true, "truncate_to_length": 10000, "stochastic": true}
+  },
+  "bootstrap": {"paired_seed_resamples": 10000, "confidence_level": 0.95, "implemented": false},
+  "instrumentation": {"event_scheme_version": "1.0", "clock_hit_bit_model": "hardware", "opt_overhead": "offline_diagnostic_only", "victim_inspections_denominator": "measured_faults_including_free_frame_faults", "zero_denominator_result": 0.0},
+  "validation": {"opt_lower_bound_scope": "complete_cold_start_trace", "monotonicity_scope": "complete_cold_start_trace", "measured_gap_is_signed_and_not_clamped": true}
+}
