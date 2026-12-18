@@ -2,7 +2,7 @@
 
 A deterministic, trace-driven page replacement simulator implementing **OPT (Belady's MIN)**, **FIFO**, **LRU**, and **Clock** with cycle-free algorithm-level instrumentation, preregistered workloads (**W1–W6**), and an independent verification gate.
 
-This repository implements the experimental specification from Sections 3.1–3.2 of `OSG_RBL_Report_ClassSE2111_Group4(2).docx` (core simulator v1.2.0), together with the materialized 42-trace suite in `workloads/` and the Stage 3 experimental outputs and bootstrap analysis in `results_stage3/`.
+This repository implements the experimental specification from Sections 3.1–3.2 of `OSG_RBL_Report_ClassSE2111_Group4.docx` (core simulator v1.2.0), together with the materialized 42-trace suite in `workloads/` and the Stage 3 experimental outputs and bootstrap analysis in `results_stage3/`.
 
 ---
 
